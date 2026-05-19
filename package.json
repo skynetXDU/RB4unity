@@ -1,0 +1,18 @@
+{
+  "name": "com.skynets.rb4unity",
+  "displayName": "rb4unity",
+  "version": "0.1.0",
+  "unity": "2022.0",
+  "description": "unity\u5b98\u65b9\u6ca1\u6709\u53d8\u901f\u4e0d\u53d8\u8c03\u7684\u4e1c\u897f\uff0cAudioSource\u53d8\u901f\u7684\u540c\u65f6\u4f1a\u5e26\u7740\u97f3\u9ad8\u4e00\u8d77\u53d8\uff0c\u8fd9\u91cc\u7528rubberband\u5c01\u88c5\u4e86\u4e00\u4e2a\u63d2\u4ef6",
+  "dependencies": {
+    "com.unity.test-framework": "1.6.0"
+  },
+  "author": {
+    "name": "skynet",
+    "url": "https://github.com/skynetXDU",
+    "email": "skynetxdu@gmail.com"
+  },
+  "changelogUrl": "https://example.com/changelog.html",
+  "documentationUrl": "https://example.com/",
+  "licensesUrl": "https://example.com/licensing.html"
+}
