@@ -19,7 +19,7 @@ public static async Task<AudioClip> StrechClipAsync(AudioClip clip, float speed,
 ```
 
 使用时，传入一个clip和目标倍速，这个函数就会返回倍速好的newClip，直接`audioSource.clip = newClip`就行了。
-如果要更好的效果，让`useR3=true`，但速度会变慢；
+如果要更好的效果，让`useR3=true`，但处理速度会变慢；
 
 #### 源码
 我对rubberband的封装在这里：https://github.com/skynetXDU/rubberband4unity ，这里我裁剪掉了原版库里用不到的配置
