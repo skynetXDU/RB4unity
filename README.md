@@ -3,7 +3,7 @@
 unity自带的API做不到变速不变调，这里用rubberband封装了一个插件，实现变速不变调。
 
 #### 使用
-在unity中用https://github.com/skynetXDU/RB4unity.git 这个url安装，然后就可以用这个函数了：
+在unity中用https://github.com/skynetXDU/RB4unity.git 这个url安装，然后`using SKYNET;`就可以用这个函数了：
 
 ```csharp
 /// <summary>
