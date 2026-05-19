@@ -18,11 +18,13 @@ unity自带的API做不到变速不变调，这里用rubberband封装了一个�
 public static async Task<AudioClip> StrechClipAsync(AudioClip clip, float speed, bool useR3 = false, int crispness = 5, bool enableLog = true);
 ```
 
-使用时，传入一个clip和目标倍速，这个函数就会返回倍速好的newClip，直接`audioSource.clip = newClip`就行了。
+使用时，传入一个clip和目标倍速，这个函数就会返回倍速好的newClip，直接`audioSource.clip = newClip`就行了；
+
 如果要更好的效果，让`useR3=true`，但处理速度会变慢；
+
 这是一个异步函数，注意`await`
 
 #### 源码
-我对rubberband的封装在这里：https://github.com/skynetXDU/rubberband4unity ，这里我裁剪掉了原版库里用不到的配置，用这个仓库可以编译出Runtime/Plugins文件夹下的二进制文件，详情参考[这里](https://github.com/skynetXDU/rubberband4unity/blob/default/rubberband4unity/build.md)
-rubberband源码在这里：https://github.com/breakfastquay/rubberband
-要注意GPL许可，如果商业应用，要向rubberband取得许可证
+- 我对rubberband的封装在这里：https://github.com/skynetXDU/rubberband4unity ，这里我裁剪掉了原版库里用不到的配置，用这个仓库可以编译出Runtime/Plugins文件夹下的二进制文件，详情参考[这里](https://github.com/skynetXDU/rubberband4unity/blob/default/rubberband4unity/build.md)
+- rubberband源码在这里：https://github.com/breakfastquay/rubberband
+- 注意GPL许可，如果商业应用，要向rubberband取得许可证
